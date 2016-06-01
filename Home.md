@@ -1,23 +1,22 @@
 # Welcome to the Criv wiki!
 
-## Criv is based on the Python language, version 2.7
-
-To install Python 2.7 : https://www.python.org/
 
 ## CRIV_app installation: 
+
+Criv is based on the Python language, version 2.7
+To install Python 2.7 : [https://www.python.org/](https://www.python.org/)
 
 Download CRIV_app as a zip archive or clone it with git.
 
 Criv depends on Gmsh (mesh creation) and Sutra (flow model). You need to place the two executables in the ./bin directory of the CRIV_app directory.
 
 The executables and source codes can be found at following locations:
-SUTRA : http://water.usgs.gov/nrp/gwsoftware/sutra.html
+SUTRA : [http://water.usgs.gov/nrp/gwsoftware/sutra.html] (http://water.usgs.gov/nrp/gwsoftware/sutra.html)
 
-Gmsh : http://geuz.org/gmsh/#Download
-
+Gmsh : [http://geuz.org/gmsh/#Download](http://geuz.org/gmsh/#Download)
 ## Using CRIV
 
-You first need to set your input parameters in the ./model/user_param.txt text file
+You first need to set your input parameters in the ``./model/user_param.txt`` text file
 
 To launch the app you need to open a python terminal in the CrivApp/model/ directory
 
