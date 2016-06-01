@@ -1,7 +1,6 @@
 ## CRIV_app installation: 
 
-Criv is based on the Python language, version 2.7
-To install Python 2.7 : [https://www.python.org/](https://www.python.org/)
+Criv is based on the Python language, version 2.7. To install Python 2.7 : [https://www.python.org/](https://www.python.org/)
 
 Download CRIV_app as a zip archive or clone it with git.
 
