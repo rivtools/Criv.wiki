@@ -17,25 +17,9 @@ The executables and source codes can be found at following locations:
 
 You first need to set your input parameters in the ``./model/user_param.txt`` text file as follow: 
 
-`cell_thickness[L] 30 
-cell_width[L] 10 
-river_width[L] 5 
-river_depth[L] 0.5
-bank_angle[°] 45 
-riverbed_thickness[L] 1 
-anisotropy[-] 0.6 
-aquifer_hydraulic_conductivity[L/T] 5e-04 
-riverbed_hydraulic_conductivity[L/T] 5e-04 
-maximum_gw-sw_head_gradient[%] 2 
-SD_cell_thickness[L] 1 
-SD_cell_width[L] 10
-SD_river_width[L] 1
-SD_river_depth[L] 1  
-SD_bank_angle[°] 1  
-SD_riverbed_thickness[L] 3
-SD_anisotropy[-] 2 
-SD_aquifer_hydraulic_conductivity[L/T] 5
-SD_reverbed_hydraulic_conductivity[L/T] 5 `
+
+`````````test 1`````````
+
 
 To launch the app you need to open a python terminal in the ``CrivApp/model/`` directory
 
