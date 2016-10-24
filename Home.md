@@ -15,10 +15,8 @@ The executables and source codes can be found at following locations:
 
 ## Using CRIV
 
-You first need to set your input parameters in the ``./model/user_param.txt`` text file as follow: 
+You first need to set your input parameters in the ``./model/user_param.txt`` text file following : 
 
-
-`````````test 1`````````
 
 
 To launch the app you need to open a python terminal in the ``CrivApp/model/`` directory
