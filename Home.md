@@ -1,12 +1,12 @@
 ## CRIV_app installation: 
 
-Criv is based on the Python language, version 2.7. To install Python 2.7 : [https://www.python.org/](https://www.python.org/)
+Criv is based on the Python language, version 2.7. To install Python 2.7 : [https://www.python.org/](https://www.python.org). For MS Windows users, we recommend the use of the integrated Python-XY suite [https://python-xy.github.io/](https://python-xy.github.io/), which contains all the modules required by Criv.
 
 Download CRIV_app as a zip archive or clone it with git.
 
 Criv depends on Gmsh (mesh creation) and Sutra (flow model). You need to place the two executables in the ./bin directory of the CRIV_app directory depending on your Operating System (Microsoft, macOS, Linux).
 
-The executables and source codes can be found at following locations:
+The executables are provided in the Criv app, but can also be found together with  source codes at following locations:
 **SUTRA**: 
 [http://water.usgs.gov/nrp/gwsoftware/sutra.html] (http://water.usgs.gov/nrp/gwsoftware/sutra.html)
 
