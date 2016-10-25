@@ -105,4 +105,6 @@ and
 prep_file.CRIV_dist_plot(param)
 ```
 
-to plot the probabilistic CRIV distribution in the ``CrivApp/output/`` folder.
+to plot the probabilistic CRIV distribution in the ``CrivApp/output/`` folder:
+
+![](https://github.com/rivtools/Criv/blob/master/fig/plot_CRIV_dist.png)
