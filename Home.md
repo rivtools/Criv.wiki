@@ -61,7 +61,9 @@ Then, past in the Python terminal :
 prep_file.compute_Xfar(param)
 ```
 
-then, you can observed the horizontal component of flow from river's center in the  ``CrivApp/output/model.png`` so as to adapt your cell width.
+then, you can observed the horizontal component of flow from river's center in the  ``CrivApp/output/model.png`` so as to adapt your cell width:
+
+![](https://github.com/rivtools/Criv/blob/master/fig/plot_xfar.png)
 
 **Compute CRIV**: 
 
@@ -71,7 +73,9 @@ After preliminary steps you can coompute CRIV by pasting in the Python terminal 
 prep_file.compute_CRIV(param)
 ```
 
-regression line, CRIV and R2 value can then be obtain in the ``CrivApp/output/`` folder.
+regression line, CRIV and R2 value can then be obtain in the ``CrivApp/output/`` folder:
+
+![](https://github.com/rivtools/Criv/blob/master/fig/regression_line.png)
 
 **CRIV distribution from parameter distribution**:
 
