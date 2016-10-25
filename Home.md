@@ -29,6 +29,7 @@ aquifer_hydraulic_conductivity[L/T] 5e-04
 riverbed_hydraulic_conductivity[L/T] 5e-04 
 
 ```
+![](https://github.com/rivtools/Criv/blob/master/fig/model_shem.png)
 
 To launch the app you need to open a python terminal in the ``CrivApp/model/`` directory
 
