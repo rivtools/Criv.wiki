@@ -18,7 +18,7 @@ The executables are provided in the Criv app, but can also be found together wit
 
 ## Using CRIV
 
-You first need to set your input parameters in the ``./model/user_param.txt`` text file following : 
+You first need to set your input parameters in the ``user_param.txt`` text file following : 
 
 ```
 cell_thickness[L] 30 
