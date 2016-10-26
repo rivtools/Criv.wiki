@@ -50,7 +50,7 @@ prep_file.build_model(param)
 ```
 then, you can take a look to ``CrivApp/output/model.png`` so as to check the validity of the created geometry.
 
-At now each for fonction a grid will be created by gmsh:
+At now for each Criv's fonction a grid will be created by gmsh:
 
 ![](https://github.com/rivtools/Criv/blob/master/fig/x_section.png)
 
